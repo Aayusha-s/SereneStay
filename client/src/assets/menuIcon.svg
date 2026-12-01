@@ -1,1 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#1f1f1f"><path d="M3,18V16H21v2H3Zm0-5V11H21v2H3ZM3,8V6H21V8H3Z"/></svg>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Uploaded to: SVG Repo, www.svgrepo.com, Transformed by: SVG Repo Mixer Tools -->
+<svg xmlns="http://www.w3.org/2000/svg" class="icon" style="vertical-align: middle; fill: currentcolor; overflow: hidden; width: 200px; height: 200px; color: rgb(0, 0, 0);" version="1.1" viewBox="0 0 1024 1024" width="200px" height="200px" fill="#000000" transform="matrix(-1, 0, 0, 1, 0, 0)">
+<g id="SVGRepo_bgCarrier" stroke-width="0"/>
+<g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="SVGRepo_iconCarrier">
+<path d="M682.666667 181.333333a32 32 0 0 1 0 64H170.666667a32 32 0 0 1 0-64h512zM853.333333 480a32 32 0 0 1 0 64H170.666667a32 32 0 0 1 0-64h682.666666zM512 778.666667a32 32 0 0 1 0 64H170.666667a32 32 0 0 1 0-64h341.333333z" fill="#ffffff"/>
+</g>
+</svg>
