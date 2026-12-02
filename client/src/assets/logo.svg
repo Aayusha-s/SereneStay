@@ -1,5 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220">
-  <title>SereneStay wordmark white</title>
-  <rect width="900" height="220" fill="none"/>
-  <text x="450" y="145" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-size="112" font-weight="400" letter-spacing="-4">SereneStay</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="120" viewBox="0 0 760 120">
+  <title>SereneStay logo</title>
+  <defs>
+    <mask id="icon-mask">
+      <rect width="120" height="120" fill="black"/>
+      <path d="M20 37 Q20 28 28 23 L52 9 Q60 4 68 9 L92 23 Q100 28 100 37 V91 Q100 101 90 101 H30 Q20 101 20 91 Z" fill="white"/>
+      <path d="M39 67 Q60 82 81 67" fill="none" stroke="black" stroke-width="5" stroke-linecap="round"/>
+    </mask>
+  </defs>
+  <rect x="0" y="0" width="120" height="120" fill="#FFFFFF" mask="url(#icon-mask)"/>
+  <text x="119" y="84" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="700" letter-spacing="-2">SereneStay</text>
 </svg>

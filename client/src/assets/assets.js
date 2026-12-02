@@ -27,17 +27,19 @@ import addIcon from './addIcon.svg'
 import dashboardIcon from './dashboardIcon.svg'
 import listIcon from './listIcon.svg'
 import uploadArea from './uploadArea.svg'
-import exclusiveOfferCardImg1 from './exclusiveOfferCardImg1.jpg'
-import exclusiveOfferCardImg2 from './exclusiveOfferCardImg2.jpg'
-import exclusiveOfferCardImg3 from './exclusiveOfferCardImg3.jpg'
-import roomImg1 from './roomImg1.jpg'
-import roomImg2 from './roomImg2.jpg'
-import roomImg3 from './roomImg3.jpg'
-import roomImg4 from './roomImg4.jpg'
+import exclusiveOfferCardImg1 from './exclusiveOfferCardImg1.png'
+import exclusiveOfferCardImg2 from './exclusiveOfferCardImg2.png'
+import exclusiveOfferCardImg3 from './exclusiveOfferCardImg3.png'
+import roomImg1 from './roomImg1.png'
+import roomImg2 from './roomImg2.png'
+import roomImg3 from './roomImg3.png'
+import roomImg4 from './roomImg4.png'
+import logo2 from './logo2.svg'
 
 
 export const assests = {
     logo,
+    logo2,
     searchIcon,
     userIcon,
     calenderIcon,
